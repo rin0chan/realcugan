@@ -524,12 +524,16 @@
                 filename += "-up" + this.outputScale + "x";
                 switch (this.outputDenoise) {
                     case -1:
-                        filename += "-conservative.png";
+                        filename += "-conservative";
+                        break;
                     case 1:
-                        filename += "-denoise.png";
+                        filename += "-denoise";
+                        break;
                     case 3:
-                        filename += "-denoise3x.png";
+                        filename += "-denoise3x";
+                        break;
                 }
+                filename += ".png";
                 a.download = filename;
                 a.click();
                 this.$notify({
